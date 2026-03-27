@@ -1,1 +1,1 @@
-# RTA_BS
+# Analiza danych w czasie rzeczywistym
